@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grand Design - Muhammad Arifin Ilham</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+        body {
+            font-family: 'Poppins', sans-serif;
+            scroll-behavior: smooth;
+        }
+    </style>
+    <!-- Chosen Palette: Energetic Blue & Yellow (Base: bg-blue-50, Primary: bg-blue-800, Accent: bg-yellow-500, Text: text-blue-900/text-gray-800) -->
+    <!-- Application Structure Plan: SPA ini dirancang sebagai alur narasi vertikal yang statis dan sequential. Dimulai dengan Hero (Kandidat), Visi & Misi (Tujuan), lalu bagian inti "Pilar Strategis". Bagian "Pilar" diubah dari komponen tab interaktif menjadi tampilan daftar statis untuk menyajikan ketiga pilar secara langsung dan berurutan. Struktur ini dipilih untuk kemudahan konsumsi dan navigasi yang cepat. Navigasi sticky JS (smooth scroll) menghubungkan semua bagian. -->
+    <!-- Visualization & Content Choices: Laporan Info: Visi, 3 Misi, 3 Pilar (teks). Tujuan: Menginformasikan, Mengorganisir. Metode Presentasi: Visi (Blockquote), Misi (Grid 3-kolom Tailwind), Pilar (Tampilan Daftar Statis). Interaksi: Interaksi tombol dihapus. Hanya menyisakan smooth scrolling pada navigasi utama. Justifikasi: Mengubah interaktivitas menjadi presentasi statis sesuai permintaan, menggunakan struktur HTML/CSS yang jelas. Library/Metode: Vanilla JS hanya untuk smooth scroll navigasi, Tailwind untuk tata letak dan gaya. -->
+    <!-- CONFIRMATION: NO SVG graphics used. NO Mermaid JS used. -->
+</head>
+<body class="bg-blue-50 text-gray-800 leading-relaxed">
+
+    <header class="bg-blue-800 text-white p-8 md:p-16 text-center shadow-lg">
+        <h1 class="text-4xl md:text-5xl font-bold mb-4">GRAND DESIGN KEPEMIMPINAN</h1>
+        <p class="text-2xl md:text-3xl font-light mb-2">Muhammad Arifin Ilham</p>
+        <p class="text-lg text-blue-200">Calon Ketua Himpunan Mahasiswa Agribisnis (HIMAGRI) 2025-2026</p>
+    </header>
+
+    <nav class="sticky top-0 bg-white shadow-md z-50">
+        <div class="max-w-5xl mx-auto px-4">
+            <div class="flex justify-center items-center space-x-4 md:space-x-8 py-4 overflow-x-auto">
+                <a href="#visi-misi" class="nav-link text-gray-700 hover:text-blue-700 font-semibold px-3 py-2 text-sm md:text-base text-center">Visi & Misi</a>
+                <a href="#pilar" class="nav-link text-gray-700 hover:text-blue-700 font-semibold px-3 py-2 text-sm md:text-base text-center">Pilar Strategis</a>
+                <a href="#penutup" class="nav-link text-gray-700 hover:text-blue-700 font-semibold px-3 py-2 text-sm md:text-base text-center">Penutup</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="max-w-5xl mx-auto p-5 md:p-8 space-y-16 mt-8">
+
+        <section id="visi-misi">
+            <h2 class="text-3xl font-bold text-blue-900 text-center mb-4">Visi & Misi</h2>
+            <p class="text-center text-gray-600 mb-10 max-w-3xl mx-auto">Menjabarkan panduan moral dan tujuan kolektif yang akan menjadi bintang penuntun HIMAGRI selama satu periode ke depan, berfokus pada pertumbuhan bersama dan kontribusi nyata.</p>
+
+            <div class="bg-white p-6 md:p-8 rounded-xl shadow-xl mb-12">
+                <h3 class="text-2xl font-semibold text-blue-700 mb-4">Visi</h3>
+                <blockquote class="border-l-4 border-yellow-500 pl-4 md:pl-6 italic text-lg md:text-xl text-gray-700">
+                    "Mewujudkan himpunan mahasiswa agribisnis yang solid dan berintegritas, kreatif dan progresif dalam keilmuan, serta berjiwa kekeluargaan, untuk tumbuh bersama sebagai penggerak dan berkontribusi secara nyata bagi kemajuan agribisnis dan kampus."
+                </blockquote>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="bg-white p-6 rounded-xl shadow-lg transform transition duration-300 hover:scale-105 border-t-4 border-yellow-500">
+                    <h3 class="text-xl font-bold text-blue-700 mb-3">Misi 1: Soliditas</h3>
+                    <p class="text-gray-700">Membangun soliditas pergerakan yang beretika serta rasa kekeluargaan yang mendalam antar mahasiswa agribisnis.</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-lg transform transition duration-300 hover:scale-105 border-t-4 border-yellow-500">
+                    <h3 class="text-xl font-bold text-blue-700 mb-3">Misi 2: Program Aplikatif</h3>
+                    <p class="text-gray-700">Menghadirkan program yang berbasis riset, inspiratif, dan aplikatif demi mewujudkan kemanfaatan yang berkelanjutan bagi anggota dan masyarakat.</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-lg transform transition duration-300 hover:scale-105 border-t-4 border-yellow-500">
+                    <h3 class="text-xl font-bold text-blue-700 mb-3">Misi 3: Kolaborasi</h3>
+                    <p class="text-gray-700">Menjadi wadah kolaborasi dan ruang dialog yang inklusif bagi pengembangan potensi mahasiswa secara dinamis, terbuka, dan berorientasi pada pengabdian.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="pilar">
+            <h2 class="text-3xl font-bold text-blue-900 text-center mb-4">Pilar Strategis Pergerakan</h2>
+            <p class="text-center text-gray-600 mb-10 max-w-3xl mx-auto">Fondasi pergerakan ini diterjemahkan ke dalam tiga pilar utama yang saling bersinergi, terinspirasi dari Trilogi Pergerakan Himpunan, disajikan secara berurutan.</p>
+
+            <div id="pilar-content-container" class="space-y-12">
+                
+                <div id="pilar1" class="pilar-content space-y-4 bg-white p-6 md:p-10 rounded-xl shadow-xl">
+                    <span class="inline-block bg-yellow-200 text-yellow-800 text-sm font-semibold px-4 py-1 rounded-full">Fokus: Kaderisasi</span>
+                    <h3 class="text-2xl font-bold text-blue-900 mt-2">Pilar I: Pembangunan Internal (Soliditas dan Integritas)</h3>
+                    <p class="text-lg font-semibold italic text-gray-600">"Mewujudkan Himpunan sebagai Pusat Kaderisasi dan Kekeluargaan yang Beretika."</p>
+                    <p class="text-gray-700">Pilar ini merupakan <strong>Fondasi Utama</strong> yang berorientasi pada <strong>Kaderisasi</strong> atau pembentukan karakter anggota. Fokusnya adalah membangun individu mahasiswa Agribisnis yang <strong>berintegritas tinggi</strong> dan <strong>beretika pergerakan</strong> yang kokoh, sehingga terwujud soliditas kolektif dan rasa kekeluargaan yang mendalam. Ini adalah langkah awal untuk melahirkan pemimpin dan penggerak masa depan Agribisnis.</p>
+                </div>
+                
+                <div id="pilar2" class="pilar-content space-y-4 bg-white p-6 md:p-10 rounded-xl shadow-xl">
+                    <span class="inline-block bg-yellow-200 text-yellow-800 text-sm font-semibold px-4 py-1 rounded-full">Fokus: Pendidikan dan Penelitian</span>
+                    <h3 class="text-2xl font-bold text-blue-900 mt-2">Pilar II: Pengembangan Akademik (Keilmuan dan Progresivitas)</h3>
+                    <p class="text-lg font-semibold italic text-gray-600">"Mendorong Mahasiswa Agribisnis menjadi Insan yang Kreatif dan Unggul dalam Keilmuan."</p>
+                    <p class="text-gray-700">Pilar ini mewujudkan komitmen HIMAGRI terhadap <strong>Tri Dharma Perguruan Tinggi</strong> di bidang <strong>Pendidikan dan Penelitian</strong>. Fokusnya adalah menciptakan iklim <strong>progresif dalam keilmuan</strong>, mendorong mahasiswa untuk berpikir <strong>kreatif berbasis riset</strong>, dan menguasai kemampuan aplikatif yang relevan, menjadikan ilmu Agribisnis sebagai modal utama pergerakan.</p>
+                </div>
+                
+                <div id="pilar3" class="pilar-content space-y-4 bg-white p-6 md:p-10 rounded-xl shadow-xl">
+                    <span class="inline-block bg-yellow-200 text-yellow-800 text-sm font-semibold px-4 py-1 rounded-full">Fokus: Pengabdian dan Gerakan</span>
+                    <h3 class="text-2xl font-bold text-blue-900 mt-2">Pilar III: Sinergi Eksternal (Kolaborasi dan Kontribusi)</h3>
+                    <p class="text-lg font-semibold italic text-gray-600">"Menjadikan Himpunan sebagai Agen Perubahan dan Kontributor Nyata bagi Masyarakat."</p>
+                    <p class="text-gray-700">Pilar ini adalah puncak perwujudan Misi Himpunan sebagai <strong>Agen Perubahan dan Kontributor Nyata</strong> (<strong>Pengabdian dan Gerakan</strong>). Ini mencakup pelaksanaan <strong>Pengabdian kepada Masyarakat</strong> sebagai bagian dari Tri Dharma, memperluas <strong>kolaborasi dan ruang dialog yang inklusif</strong> dengan pihak eksternal, dan memastikan HIMAGRI berperan aktif dalam kemajuan Agribisnis di Tasikmalaya dan Kampus.</p>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="penutup">
+            <h2 class="text-3xl font-bold text-blue-900 text-center mb-4">Komitmen Pelaksanaan</h2>
+            <p class="text-center text-gray-600 mb-10 max-w-3xl mx-auto">Sebuah penegasan komitmen untuk menggerakkan roda organisasi dan mewujudkan visi besar bersama.</p>
+            
+            <div class="bg-white p-6 md:p-8 rounded-xl shadow-xl text-center border-b-4 border-yellow-500">
+                <p class="text-gray-700 mb-4">Grand Design ini adalah komitmen nyata untuk mentransformasi HIMAGRI menjadi organisasi yang tidak only berkutat pada isu internal, tetapi juga mampu menjadi <strong>agen perubahan</strong> (penggerak) dan <strong>pemberi manfaat</strong> (berkontribusi nyata) bagi ekosistem Agribisnis di Tasikmalaya dan Kampus.</p>
+                <p class="text-lg font-semibold text-blue-700">Dengan semangat <strong>Soliditas, Integritas, Kreativitas, dan Pengabdian</strong>, Muhammad Arifin Ilham siap memimpin HIMAGRI untuk tumbuh bersama menuju masa depan yang lebih progresif.</p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-blue-800 text-white text-center p-8 mt-16">
+        <p>&copy; 2025 Muhammad Arifin Ilham</p>
+        <p class="text-blue-200">Himpunan Mahasiswa Agribisnis (HIMAGRI) - Universitas Perjuangan Tasikmalaya</p>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const navLinks = document.querySelectorAll('.nav-link');
+
+            navLinks.forEach(link => {
+                link.addEventListener('click', (e) => {
+                    e.preventDefault();
+                    const targetId = link.getAttribute('href');
+                    const targetElement = document.querySelector(targetId);
+                    if (targetElement) {
+                        const offsetTop = targetElement.offsetTop - 80; 
+                        window.scrollTo({
+                            top: offsetTop,
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+            
+            // Logika tombol pilar telah dihapus sesuai permintaan.
+        });
+    </script>
+
+</body>
+</html>
